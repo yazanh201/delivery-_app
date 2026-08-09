@@ -126,7 +126,7 @@
     "uuid": "^11.0.2"
   },
   "devDependencies": {
-    "@expo/metro-config": "~0.20.0",
+    "@expo/metro-config": "~57.0.7",
     "babel-plugin-transform-remove-console": "^6.9.4",
     "babel-preset-expo": "~13.0.0",
     "babel-preset-react-native": "^4.0.1",
